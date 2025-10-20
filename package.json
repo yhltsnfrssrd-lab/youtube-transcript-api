@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "youtube-transcript": "2.2.1"
+    "youtube-transcript": "^1.0.7"
   }
 }
+
