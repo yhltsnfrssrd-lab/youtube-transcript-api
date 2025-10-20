@@ -1,0 +1,8 @@
+{
+  "name": "yt-transcript-api",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "youtube-transcript": "2.2.1"
+  }
+}
